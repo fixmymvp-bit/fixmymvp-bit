@@ -29,8 +29,9 @@ last-seat race with two real browser sessions.
 | --- | ---: | ---: |
 | Production dependency advisories | 41 | 2 |
 | High / critical advisories | 24 | 0 |
-| Main JavaScript bundle, gzip | 1.08 MB | 540 KB |
-| Automated checks | 0 | 30 |
+| Main JavaScript bundle, gzip | 1.08 MB | 366 KB |
+| Automated checks | 0 | 125 |
+| Lighthouse accessibility | 67 | 100 |
 
 [Read the article-style case study](https://fixmymvp.vercel.app/case-studies/rsvquick)
 ·
