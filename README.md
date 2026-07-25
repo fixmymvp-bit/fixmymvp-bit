@@ -36,7 +36,7 @@ last-seat race with two real browser sessions.
 ·
 [Inspect the rescued repository](https://github.com/fixmymvp-bit/rsvquick)
 ·
-[View the original project](https://github.com/monkeymonk/rsvquick)
+[View the original project](https://github.com/AnsellMaximilian/rsvquick)
 
 > This is an independent rescue of an MIT-licensed open-source project.
 > FixMyMVP was not hired by, and is not affiliated with, the original author.
