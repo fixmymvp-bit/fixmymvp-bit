@@ -1,22 +1,19 @@
 <p align="center">
-  <a href="https://fixmymvp.vercel.app">
+  <a href="https://www.fixmymvp.pro">
     <img src="./assets/wordmark.svg" width="355" alt="FixMyMVP" />
   </a>
 </p>
 
-<h3 align="center">Your MVP works. Now make it trustworthy.</h3>
+<h3 align="center">Your MVP looks amazing. But is it ready for real users?</h3>
 
 <p align="center">
-  Evidence-led production-readiness engineering for working MVPs:
-  security, data integrity, deployment, performance, and the tests that prove it.
+  Helping non-technical founders review and improve their MVP’s launch-readiness.
 </p>
 
 <p align="center">
-  <a href="https://fixmymvp.vercel.app"><strong>Website</strong></a>
+  <a href="https://www.fixmymvp.pro"><strong>Website</strong></a>
   ·
-  <a href="https://fixmymvp.vercel.app/case-studies"><strong>Case studies</strong></a>
-  ·
-  <a href="https://x.com/FixMyMVP"><strong>X / @FixMyMVP</strong></a>
+  <a href="https://www.fixmymvp.pro/case-studies"><strong>Case studies</strong></a>
 </p>
 
 ## Featured rescue: RSVQuick
@@ -33,7 +30,7 @@ last-seat race with two real browser sessions.
 | Automated checks | 0 | 125 |
 | Lighthouse accessibility | 67 | 100 |
 
-[Read the article-style case study](https://fixmymvp.vercel.app/case-studies/rsvquick)
+[Read the article-style case study](https://www.fixmymvp.pro/case-studies/rsvquick)
 ·
 [Inspect the rescued repository](https://github.com/fixmymvp-bit/rsvquick)
 ·
@@ -42,19 +39,17 @@ last-seat race with two real browser sessions.
 > This is an independent rescue of an MIT-licensed open-source project.
 > FixMyMVP was not hired by, and is not affiliated with, the original author.
 
-## What we make production-ready
+## How FixMyMVP helps
 
-- Authentication and authorization boundaries
-- Database constraints, migrations, and row-level security
-- Race conditions and other high-consequence data-integrity failures
-- Repeatable local setup, CI, and end-to-end verification
-- Dependency and bundle-risk reduction
-- Evidence that distinguishes a working demo from a trustworthy product
+We help non-technical founders get their MVPs launch-ready for real users. We
+review the product, identify what needs attention, and make practical
+improvements that strengthen its launch-readiness. Whether the MVP was built
+with AI, no-code tools, a freelancer, or an agency, you get a clearer
+understanding of where it stands and what needs to happen before launch.
 
 ## Follow the work
 
-- [fixmymvp.vercel.app](https://fixmymvp.vercel.app) — brand home
-- [Case studies](https://fixmymvp.vercel.app/case-studies) — measured rescues
-- [Website source](https://github.com/fixmymvp-bit/website) — the public site
-- [RSVQuick rescue](https://github.com/fixmymvp-bit/rsvquick) — code and evidence
-- [@FixMyMVP on X](https://x.com/FixMyMVP) — updates and contact
+- [fixmymvp.pro](https://www.fixmymvp.pro) - brand home
+- [Case studies](https://www.fixmymvp.pro/case-studies) - measured rescues
+- [Website source](https://github.com/fixmymvp-bit/website) - the public site
+- [RSVQuick rescue](https://github.com/fixmymvp-bit/rsvquick) - code and evidence
